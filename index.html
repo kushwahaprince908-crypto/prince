@@ -1,36 +1,645 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#111c3c">
-  <title>Utkarsh Mobile Shop | Phones & Accessories</title>
-  <style>
-    :root{--navy:#111c3c;--blue:#2563eb;--cyan:#20d5e3;--pale:#f4f7ff;--text:#16213e;--muted:#65728c;--line:#e4eaf5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff}a{text-decoration:none;color:inherit}.top{background:#0b1430;color:#c7d4f5;padding:9px 16px;text-align:center;font-size:.82rem}.nav{height:74px;max-width:1200px;padding:0 24px;margin:auto;display:flex;align-items:center;gap:26px}.brand{font-weight:900;display:flex;align-items:center;gap:10px;color:var(--navy)}.brand b{color:var(--blue)}.icon{width:41px;height:41px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;font-size:1.4rem}nav{display:flex;gap:23px;margin-left:auto;color:#53617b;font-size:.9rem;font-weight:bold}.headbtn,.btn{display:inline-flex;gap:8px;align-items:center;justify-content:center;font-weight:800;border-radius:10px}.headbtn{background:var(--blue);color:white;padding:11px 15px;font-size:.86rem}.hero{background:linear-gradient(90deg,#101936 0%,#101936e8 43%,#10193685 100%),url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=85') center/cover;color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;right:-110px;top:-150px;width:500px;height:500px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 50px #ffffff08,0 0 0 100px #ffffff05}.hero-in{max-width:1200px;min-height:480px;margin:auto;padding:83px 24px;position:relative;z-index:1}.label{display:inline-block;border:1px solid #ffffff2c;background:#ffffff12;color:#9df8ff;border-radius:99px;padding:8px 12px;font-size:.72rem;font-weight:bold;letter-spacing:.8px}h1{font-size:clamp(2.6rem,6vw,5rem);max-width:760px;line-height:1;margin:18px 0;letter-spacing:-2px}h1 span{color:var(--cyan)}.hero p{max-width:550px;color:#c8d5f4;line-height:1.65;font-size:1.05rem}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}.btn{padding:14px 19px;border:0;cursor:pointer}.primary{background:var(--cyan);color:#09203e}.light{color:white;background:#ffffff12;border:1px solid #ffffff3d}.trust{max-width:1100px;margin:-27px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:15px;box-shadow:0 13px 34px #111c3c18}.trust div{padding:23px 28px;border-right:1px solid var(--line);display:flex;gap:13px;align-items:center}.trust div:last-child{border:0}.trust i{font-size:1.5rem;font-style:normal}.trust strong{display:block;font-size:.93rem}.trust small{display:block;color:var(--muted);margin-top:4px}.section{max-width:1200px;margin:auto;padding:78px 24px}.heading{text-align:center;max-width:630px;margin:0 auto 34px}.eyebrow{font-weight:900;font-size:.73rem;color:var(--blue);letter-spacing:1px}.heading h2{font-size:2.2rem;letter-spacing:-.8px;color:var(--navy);margin:10px 0}.heading p{margin:0;color:var(--muted);line-height:1.55}.search{display:block;width:min(390px,100%);margin:0 auto 26px;padding:13px 15px;border:1px solid var(--line);border-radius:10px;outline-color:var(--blue);font-size:.92rem}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product{position:relative;border:1px solid var(--line);border-radius:15px;padding:18px;background:#fff;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 14px 29px #111c3c13}.visual{height:108px;border-radius:10px;background:var(--pale) center/cover no-repeat}.p1{background-image:url('https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=80')}.p2{background-image:url('https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=700&q=80')}.p3{background-image:url('https://images.unsplash.com/photo-1618577608401-6f1c2c23de46?auto=format&fit=crop&w=700&q=80')}.p4{background-image:url('https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=700&q=80')}.p5{background-image:url('https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=700&q=80')}.p6{background-image:url('https://images.unsplash.com/photo-1609592806596-b43e546e3c81?auto=format&fit=crop&w=700&q=80')}.p7{background-image:url('https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?auto=format&fit=crop&w=700&q=80')}.p8{background-image:url('https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=700&q=80')}.tag{position:absolute;right:13px;top:13px;background:#e7efff;color:var(--blue);font-size:.65rem;font-weight:bold;border-radius:5px;padding:5px 7px}.product h3{font-size:1rem;color:var(--navy);margin:16px 0 5px}.product p{color:var(--muted);font-size:.81rem;line-height:1.4;margin:0 0 15px;min-height:33px}.row{border-top:1px solid #edf1f8;padding-top:13px;display:flex;align-items:center;justify-content:space-between}.price{font-size:1.13rem;color:var(--blue);font-weight:900}.enquire{border:0;background:#eaf1ff;color:var(--blue);padding:8px 9px;border-radius:7px;font-weight:bold;font-size:.71rem;cursor:pointer}.service-bg{background:var(--pale)}.services{max-width:1200px;margin:auto;padding:0 24px 76px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid #e5ecfa;border-radius:14px;padding:25px}.service i{font-style:normal;background:#eaf1ff;border-radius:11px;width:45px;height:45px;display:grid;place-items:center;font-size:1.4rem}.service h3{margin:15px 0 7px;color:var(--navy);font-size:1.04rem}.service p{margin:0;color:var(--muted);font-size:.89rem;line-height:1.55}.contact{background:var(--navy);color:white}.contact-in{max-width:1200px;margin:auto;padding:70px 24px;display:grid;grid-template-columns:1fr .85fr;gap:68px;align-items:center}.contact h2{font-size:2.2rem;margin:10px 0}.contact>p,.contact-in>div>p{color:#bfceed;line-height:1.6}.address{margin-top:23px}.address b{color:#91f6fc}.card{padding:27px;background:white;color:var(--text);border-radius:17px}.card h3{margin:0 0 7px;color:var(--navy)}.card p{font-size:.9rem;color:var(--muted);line-height:1.5}.toggle{display:flex;padding:6px;gap:5px;background:var(--pale);border-radius:11px;margin:20px 0}.toggle button{border:0;background:transparent;color:#54617a;flex:1;padding:11px 5px;border-radius:8px;font-weight:bold;cursor:pointer}.toggle button.active{background:#fff;color:var(--blue);box-shadow:0 3px 8px #111c3c15}.action{width:100%;background:var(--blue);color:#fff}.map{display:block;color:var(--blue);font-weight:bold;text-align:center;font-size:.85rem;margin-top:14px}footer{background:#080f24;color:#99add7;text-align:center;padding:22px;font-size:.82rem}@media(max-width:850px){nav{display:none}.headbtn{margin-left:auto}.products{grid-template-columns:repeat(2,1fr)}.trust{margin:0;border-radius:0}.trust div{padding:19px 14px}.contact-in{grid-template-columns:1fr;gap:32px}.services{grid-template-columns:repeat(2,1fr)}}@media(max-width:510px){.nav{padding:0 16px}.headbtn{font-size:.74rem;padding:10px}.hero-in{padding:63px 20px}.trust,.products,.services{grid-template-columns:1fr}.trust div{border-right:0;border-bottom:1px solid var(--line)}.section{padding:60px 18px}.contact-in{padding:56px 18px}.heading h2{font-size:1.9rem}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dheeraj Medical Store | Genuine Medicines, Fast Delivery</title>
+<meta name="description" content="Dheeraj Medical Store - your neighbourhood pharmacy. Browse medicines with prices, call or SMS us instantly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:            #F5FAF8;
+    --surface:       #FFFFFF;
+    --ink:           #0F2A28;
+    --ink-soft:      #4C6864;
+    --brand:         #0E7C6B;
+    --brand-dark:    #095C50;
+    --brand-tint:    #DCEFE9;
+    --blister:       #C9DAD5;
+    --call:          #E4572E;
+    --call-dark:     #C7431E;
+    --sms:           #1E88A8;
+    --sms-dark:      #16697A;
+    --line:          #D8E6E1;
+    --radius:        18px;
+    --shadow:        0 10px 30px -12px rgba(15,42,40,0.18);
+    font-size: 16px;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom: 90px;
+  }
+  h1,h2,h3, .display{ font-family:'Space Grotesk', sans-serif; letter-spacing:-0.01em; }
+  .mono{ font-family:'JetBrains Mono', monospace; }
+  a{ color:inherit; text-decoration:none; }
+  img,svg{ display:block; }
+  .container{ max-width:1180px; margin:0 auto; padding:0 24px; }
+  button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+  :focus-visible{ outline:3px solid var(--sms); outline-offset:2px; }
+
+  /* ---------- Perforated pharmacy-label edge (signature motif) ---------- */
+  .label-edge{ position:relative; }
+  .label-edge::before{
+    content:"";
+    position:absolute; top:0; left:0; right:0; height:1px;
+    background-image: radial-gradient(circle, var(--bg) 2.5px, transparent 2.6px);
+    background-size: 16px 1px;
+    background-position: 8px 0;
+  }
+  .label-edge{ padding-top:14px; }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--brand-dark); color:#fff; font-size:0.82rem;
+  }
+  .topbar .container{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:8px; padding-bottom:8px; gap:12px; flex-wrap:wrap;
+  }
+  .topbar a{ display:inline-flex; align-items:center; gap:6px; font-weight:600; }
+  .topbar a:hover{ text-decoration:underline; }
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.92); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.container{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:14px; padding-bottom:14px; gap:16px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .cross-mark{ width:42px; height:42px; flex-shrink:0; }
+  .brand-text .name{ font-size:1.18rem; font-weight:700; color:var(--brand-dark); line-height:1.1; }
+  .brand-text .tag{ font-size:0.72rem; color:var(--ink-soft); font-weight:500; letter-spacing:0.04em; text-transform:uppercase; }
+  .nav-links{ display:flex; gap:26px; font-weight:600; font-size:0.94rem; }
+  .nav-links a{ color:var(--ink-soft); transition:color .15s; }
+  .nav-links a:hover{ color:var(--brand-dark); }
+  .nav-cta{ display:flex; gap:10px; }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:10px 18px; border-radius:999px; font-weight:600; font-size:0.9rem;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s;
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn svg{ width:17px; height:17px; }
+  .btn-call{ background:var(--call); color:#fff; box-shadow:0 6px 16px -6px rgba(228,87,46,0.6);}
+  .btn-call:hover{ background:var(--call-dark); }
+  .btn-sms{ background:var(--sms); color:#fff; box-shadow:0 6px 16px -6px rgba(30,136,168,0.55);}
+  .btn-sms:hover{ background:var(--sms-dark); }
+  .btn-ghost{ background:var(--brand-tint); color:var(--brand-dark); }
+  .btn-ghost:hover{ background:#cdeade; }
+
+  /* ---------- Hero ---------- */
+  .hero{ padding:64px 0 56px; position:relative; overflow:hidden; }
+  .hero .container{
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--brand-tint); color:var(--brand-dark);
+    padding:6px 14px; border-radius:999px; font-size:0.78rem; font-weight:700;
+    letter-spacing:0.04em; text-transform:uppercase; margin-bottom:18px;
+  }
+  .eyebrow .dot{ width:7px; height:7px; border-radius:50%; background:#2E8B57; box-shadow:0 0 0 3px rgba(46,139,87,0.25); }
+  .hero h1{ font-size:clamp(2rem, 4vw, 3.1rem); font-weight:700; color:var(--ink); line-height:1.08; margin-bottom:18px; }
+  .hero h1 span{ color:var(--brand); }
+  .hero p.lead{ font-size:1.05rem; color:var(--ink-soft); max-width:48ch; margin-bottom:28px; }
+  .hero-actions{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:26px; }
+  .hero-actions .btn{ padding:13px 24px; font-size:0.98rem; }
+  .hero-note{ font-size:0.85rem; color:var(--ink-soft); display:flex; align-items:center; gap:8px; }
+
+  /* Blister-pack visual */
+  .blister-visual{
+    background:var(--surface); border:1px solid var(--line); border-radius:26px;
+    padding:26px; box-shadow:var(--shadow); position:relative;
+  }
+  .blister-visual .strip-label{
+    font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-soft);
+    font-weight:700; margin-bottom:14px; display:flex; justify-content:space-between;
+  }
+  .blister-grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+  .pill{
+    aspect-ratio:1; border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, #ffffff 0%, var(--blister) 45%, var(--brand-tint) 100%);
+    border:1px solid #b9d0c9;
+    position:relative;
+  }
+  .pill::after{
+    content:""; position:absolute; inset:28%;
+    border-radius:50%; background:var(--brand); opacity:0.16;
+  }
+  .pill.active::after{ opacity:0.85; }
+  .blister-visual .foot{
+    margin-top:16px; padding-top:14px; border-top:1px dashed var(--line);
+    font-size:0.8rem; color:var(--ink-soft); display:flex; justify-content:space-between;
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust{ background:var(--brand-tint); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .trust .container{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:20px; padding:26px 24px;
+  }
+  .trust-item{ display:flex; align-items:center; gap:12px; }
+  .trust-item svg{ width:26px; height:26px; color:var(--brand-dark); flex-shrink:0; }
+  .trust-item .t{ font-weight:700; font-size:0.92rem; color:var(--ink); }
+  .trust-item .s{ font-size:0.78rem; color:var(--ink-soft); }
+
+  /* ---------- Catalog ---------- */
+  .catalog{ padding:64px 0; }
+  .section-head{ text-align:center; max-width:640px; margin:0 auto 36px; }
+  .section-head .eyebrow{ margin-bottom:14px; }
+  .section-head h2{ font-size:clamp(1.6rem,3vw,2.3rem); margin-bottom:10px; }
+  .section-head p{ color:var(--ink-soft); font-size:0.98rem; }
+
+  .catalog-controls{
+    display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:space-between;
+    margin-bottom:26px;
+  }
+  .search-box{
+    flex:1 1 260px; display:flex; align-items:center; gap:10px;
+    background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:11px 16px; box-shadow:0 2px 6px rgba(15,42,40,0.04);
+  }
+  .search-box svg{ width:18px; height:18px; color:var(--ink-soft); flex-shrink:0; }
+  .search-box input{
+    border:none; outline:none; width:100%; font-size:0.95rem; font-family:'Inter',sans-serif; background:transparent; color:var(--ink);
+  }
+  .chip-row{ display:flex; gap:8px; flex-wrap:wrap; }
+  .chip{
+    padding:8px 15px; border-radius:999px; font-size:0.83rem; font-weight:600;
+    background:var(--surface); border:1px solid var(--line); color:var(--ink-soft);
+    transition:all .15s;
+  }
+  .chip:hover{ border-color:var(--brand); color:var(--brand-dark); }
+  .chip.active{ background:var(--brand); color:#fff; border-color:var(--brand); }
+
+  .result-count{ font-size:0.85rem; color:var(--ink-soft); margin-bottom:16px; }
+
+  .med-grid{
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(240px,1fr)); gap:18px;
+  }
+  .med-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:18px 18px 16px; box-shadow:0 2px 10px rgba(15,42,40,0.05);
+    transition:transform .15s, box-shadow .15s; display:flex; flex-direction:column; gap:10px;
+  }
+  .med-card:hover{ transform:translateY(-3px); box-shadow:var(--shadow); }
+  .med-card .top-row{ display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+  .med-card .cat-tag{
+    font-size:0.66rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;
+    color:var(--brand-dark); background:var(--brand-tint); padding:4px 9px; border-radius:999px;
+  }
+  .stock-dot{ display:flex; align-items:center; gap:5px; font-size:0.7rem; color:#2E8B57; font-weight:600; }
+  .stock-dot span.d{ width:6px; height:6px; border-radius:50%; background:#2E8B57; }
+  .med-card h3{ font-size:1.02rem; font-weight:700; color:var(--ink); line-height:1.25; }
+  .med-card .pack{ font-size:0.8rem; color:var(--ink-soft); }
+  .med-card .price-row{
+    margin-top:auto; display:flex; align-items:flex-end; justify-content:space-between;
+    padding-top:10px; border-top:1px dashed var(--line);
+  }
+  .price{ font-size:1.25rem; font-weight:600; color:var(--brand-dark); }
+  .price small{ font-size:0.72rem; font-weight:500; color:var(--ink-soft); }
+  .order-btn{
+    display:inline-flex; align-items:center; gap:6px;
+    background:var(--ink); color:#fff; padding:8px 13px; border-radius:10px;
+    font-size:0.78rem; font-weight:600;
+  }
+  .order-btn svg{ width:14px; height:14px; }
+  .order-btn:hover{ background:var(--brand-dark); }
+
+  .no-results{ text-align:center; padding:50px 20px; color:var(--ink-soft); }
+
+  .price-note{ text-align:center; font-size:0.78rem; color:var(--ink-soft); margin-top:28px; }
+
+  /* ---------- Contact ---------- */
+  .contact{ padding:64px 0 80px; }
+  .contact-card{
+    background:var(--brand-dark); color:#fff; border-radius:28px; overflow:hidden;
+    display:grid; grid-template-columns:1.1fr 0.9fr;
+  }
+  .contact-info{ padding:44px 40px; }
+  .contact-info h2{ font-size:clamp(1.5rem,2.8vw,2rem); margin-bottom:12px; }
+  .contact-info p{ color:#CFE6DF; font-size:0.96rem; max-width:42ch; margin-bottom:26px; }
+  .contact-detail{ display:flex; gap:14px; align-items:flex-start; margin-bottom:18px; }
+  .contact-detail svg{ width:22px; height:22px; flex-shrink:0; color:#8FE0C9; margin-top:2px; }
+  .contact-detail .t{ font-weight:700; font-size:0.95rem; }
+  .contact-detail .s{ font-size:0.85rem; color:#CFE6DF; }
+  .contact-cta{ display:flex; gap:12px; margin-top:28px; flex-wrap:wrap; }
+  .contact-visual{
+    background:
+      radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08) 0, transparent 45%),
+      repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 26px);
+    display:flex; align-items:center; justify-content:center; padding:30px;
+  }
+  .contact-visual .big-cross{ width:130px; height:130px; opacity:0.9; }
+
+  footer{ text-align:center; padding:26px 20px; font-size:0.82rem; color:var(--ink-soft); }
+  footer strong{ color:var(--ink); }
+
+  /* ---------- Floating Call/SMS toggle ---------- */
+  .fab-wrap{
+    position:fixed; right:20px; bottom:20px; z-index:100;
+    display:flex; flex-direction:column; align-items:flex-end; gap:10px;
+  }
+  .mode-switch{
+    display:flex; align-items:center; background:var(--surface);
+    border:1px solid var(--line); border-radius:999px; padding:4px;
+    box-shadow:var(--shadow); gap:2px;
+  }
+  .mode-switch button{
+    position:relative; z-index:2; padding:8px 16px; border-radius:999px;
+    font-size:0.8rem; font-weight:700; color:var(--ink-soft);
+    display:flex; align-items:center; gap:6px; transition:color .2s;
+  }
+  .mode-switch button svg{ width:14px; height:14px; }
+  .mode-switch button.on{ color:#fff; }
+  .mode-switch{ position:relative; }
+  .switch-thumb{
+    position:absolute; top:4px; bottom:4px; left:4px; width:calc(50% - 4px);
+    border-radius:999px; background:var(--call); transition:transform .25s ease, background .25s ease;
+    z-index:1;
+  }
+  .switch-thumb.sms{ transform:translateX(100%); background:var(--sms); }
+
+  .fab{
+    width:64px; height:64px; border-radius:50%; color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 12px 26px -8px rgba(0,0,0,0.35);
+    background:var(--call); transition:background .25s ease, transform .15s;
+    animation:pulse 2.4s infinite;
+  }
+  .fab.sms{ background:var(--sms); }
+  .fab:hover{ transform:scale(1.06); }
+  .fab svg{ width:26px; height:26px; }
+  @keyframes pulse{
+    0%{ box-shadow:0 0 0 0 rgba(228,87,46,0.35), 0 12px 26px -8px rgba(0,0,0,0.35); }
+    70%{ box-shadow:0 0 0 14px rgba(228,87,46,0), 0 12px 26px -8px rgba(0,0,0,0.35); }
+    100%{ box-shadow:0 0 0 0 rgba(228,87,46,0), 0 12px 26px -8px rgba(0,0,0,0.35); }
+  }
+  .fab.sms{ animation:none; }
+
+  @media (prefers-reduced-motion: reduce){
+    .fab{ animation:none; }
+    *{ transition:none !important; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .hero .container{ grid-template-columns:1fr; }
+    .blister-visual{ order:-1; max-width:420px; }
+    .trust .container{ grid-template-columns:repeat(2,1fr); }
+    .contact-card{ grid-template-columns:1fr; }
+    .contact-visual{ display:none; }
+    .nav-links{ display:none; }
+  }
+  @media (max-width:560px){
+    .topbar .container{ font-size:0.72rem; }
+    .trust .container{ grid-template-columns:1fr; }
+    .blister-grid{ grid-template-columns:repeat(4,1fr); }
+    .nav-cta .btn span{ display:none; }
+    .nav-cta .btn{ padding:10px; }
+    .contact-info{ padding:32px 22px; }
+    .catalog-controls{ flex-direction:column; align-items:stretch; }
+  }
+</style>
 </head>
 <body>
-  <div class="top">Utkarsh Mobile Shop • Phones, accessories & friendly service</div>
-  <header><div class="nav"><a class="brand" href="#home"><span class="icon">▣</span><span>UTKARSH <b>MOBILE SHOP</b></span></a><nav><a href="#shop">Accessories</a><a href="#services">Services</a><a href="#contact">Contact</a></nav><a class="headbtn" href="tel:9335377272">☎ 9335377272</a></div></header>
-  <main>
-    <section class="hero" id="home"><div class="hero-in"><span class="label">MOBILES • ACCESSORIES • SERVICE</span><h1>Everything your <span>phone</span> needs.</h1><p>Discover smartphones, essential accessories, and dependable local service at Utkarsh Mobile Shop.</p><div class="buttons"><a class="btn primary" href="#shop">Shop accessories ↓</a><a class="btn light" href="tel:9335377272">☎ Call the shop</a></div></div></section>
-    <div class="trust"><div><i>📱</i><span><strong>Latest devices</strong><small>Popular phones & brands</small></span></div><div><i>🎧</i><span><strong>Quality accessories</strong><small>Everyday tech essentials</small></span></div><div><i>🛠️</i><span><strong>Helpful service</strong><small>Friendly local support</small></span></div></div>
-    <section class="section" id="shop"><div class="heading"><span class="eyebrow">MOBILE ACCESSORIES</span><h2>Upgrade your everyday tech</h2><p>Browse popular accessories. Prices are indicative—call us for today’s availability.</p></div><input class="search" id="search" placeholder="Search accessories..." aria-label="Search accessories"><div class="products" id="grid">
-      <article class="product" data-name="wireless bluetooth earbuds earphones"><div class="visual p1"></div><span class="tag">POPULAR</span><h3>Wireless Earbuds</h3><p>Bluetooth earbuds with charging case.</p><div class="row"><span class="price">₹799</span><button class="enquire" data-item="Wireless Earbuds">Enquire</button></div></article>
-      <article class="product" data-name="fast charger adapter"><div class="visual p2"></div><h3>Fast Charger Adapter</h3><p>Reliable charging adapter for your phone.</p><div class="row"><span class="price">₹399</span><button class="enquire" data-item="Fast Charger Adapter">Enquire</button></div></article>
-      <article class="product" data-name="usb charging cable"><div class="visual p3"></div><h3>USB Charging Cable</h3><p>Durable USB charging and data cable.</p><div class="row"><span class="price">₹199</span><button class="enquire" data-item="USB Charging Cable">Enquire</button></div></article>
-      <article class="product" data-name="mobile cover case"><div class="visual p4"></div><span class="tag">NEW</span><h3>Mobile Covers</h3><p>Stylish protective covers for many models.</p><div class="row"><span class="price">₹199</span><button class="enquire" data-item="Mobile Cover">Enquire</button></div></article>
-      <article class="product" data-name="tempered glass screen guard"><div class="visual p5"></div><h3>Tempered Glass</h3><p>Screen guard installation for selected phones.</p><div class="row"><span class="price">₹149</span><button class="enquire" data-item="Tempered Glass">Enquire</button></div></article>
-      <article class="product" data-name="power bank battery"><div class="visual p6"></div><h3>Power Bank</h3><p>Portable power for travel and everyday use.</p><div class="row"><span class="price">₹999</span><button class="enquire" data-item="Power Bank">Enquire</button></div></article>
-      <article class="product" data-name="smart watch watch"><div class="visual p7"></div><h3>Smart Watch</h3><p>Fitness tracking and smart notifications.</p><div class="row"><span class="price">₹1,299</span><button class="enquire" data-item="Smart Watch">Enquire</button></div></article>
-      <article class="product" data-name="bluetooth speaker"><div class="visual p8"></div><h3>Bluetooth Speaker</h3><p>Compact wireless speaker with rich sound.</p><div class="row"><span class="price">₹899</span><button class="enquire" data-item="Bluetooth Speaker">Enquire</button></div></article>
-    </div></section>
-    <section class="service-bg" id="services"><div class="heading" style="padding-top:74px"><span class="eyebrow">MORE THAN A SHOP</span><h2>Here when you need us</h2><p>Practical mobile services to help you stay connected.</p></div><div class="services"><article class="service"><i>🔧</i><h3>Repair Support</h3><p>Helpful assistance for common mobile issues and repair enquiries.</p></article><article class="service"><i>🔄</i><h3>Phone Exchange</h3><p>Ask our team about options when you’re ready to upgrade.</p></article><article class="service"><i>📶</i><h3>Recharge Support</h3><p>Quick help with recharges and mobile connectivity needs.</p></article></div></section>
-    <section class="contact" id="contact"><div class="contact-in"><div><span class="eyebrow" style="color:var(--cyan)">CONTACT UTKARSH</span><h2>Let’s find your next mobile essential.</h2><p>Call or send an SMS for product availability, prices, and shop details.</p><p class="address">☎ <b>9335377272</b><br>Utkarsh Mobile Shop<br>Gopalganj, Ahiraula Road, Azamgarh</p></div><div class="card"><h3>Quick contact</h3><p id="status">Call us directly for product availability and shop information.</p><div class="toggle"><button class="active" data-mode="call">☎ Call</button><button data-mode="sms">✉ SMS</button></div><a class="btn action" id="contactAction" href="tel:9335377272">☎ Call 9335377272</a><a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Utkarsh+Mobile+Shop+Gopalganj+Ahiraula+Road+Azamgarh">View location on Maps ↗</a></div></div></section>
-  </main><footer>© 2026 Utkarsh Mobile Shop • Gopalganj, Ahiraula Road, Azamgarh</footer>
-  <script>
-    const phone='9335377272',action=document.getElementById('contactAction'),status=document.getElementById('status');
-    function smsLink(item='a mobile accessory'){return `sms:${phone}?body=${encodeURIComponent('Hello Utkarsh Mobile Shop, I want to enquire about '+item+'.')}`}
-    document.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.toggle button').forEach(x=>x.classList.remove('active'));b.classList.add('active');let sms=b.dataset.mode==='sms';action.href=sms?smsLink():`tel:${phone}`;action.textContent=sms?'✉ Send SMS to 9335377272':'☎ Call 9335377272';status.textContent=sms?'Send us an SMS with the accessory or phone you need.':'Call us directly for product availability and shop information.';}));
-    document.querySelectorAll('.enquire').forEach(b=>b.addEventListener('click',()=>location.href=smsLink(b.dataset.item)));
-    document.getElementById('search').addEventListener('input',e=>document.querySelectorAll('.product').forEach(p=>p.style.display=p.dataset.name.includes(e.target.value.toLowerCase())?'':'none'));
-  </script>
-</body></html>
+
+<!-- Top utility bar -->
+<div class="topbar">
+  <div class="container">
+    <span>Open Today &middot; 8:00 AM – 10:00 PM</span>
+    <a href="tel:+919151248287" aria-label="Call Dheeraj Medical Store">
+      <svg viewBox="0 0 24 24" fill="none" width="14" height="14"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      +91 91512 48287
+    </a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site">
+  <nav class="container">
+    <div class="brand">
+      <svg class="cross-mark" viewBox="0 0 48 48" fill="none">
+        <rect x="4" y="4" width="40" height="40" rx="12" fill="#0E7C6B"/>
+        <path d="M24 13v22M13 24h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <div class="brand-text">
+        <div class="name">DHEERAJ MEDICAL STORE</div>
+        <div class="tag">Trusted Neighbourhood Pharmacy</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#catalog">Medicines</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-call" href="tel:+919151248287"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Call</span></a>
+      <a class="btn btn-sms" href="sms:+919151248287"><svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>SMS</span></a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Genuine Medicines &middot; Home Delivery</div>
+      <h1>Your health, <span>one call away.</span></h1>
+      <p class="lead">Dheeraj Medical Store stocks everyday medicines, first-aid essentials and wellness products at fair prices. Browse the price list below, then call or SMS us to order or ask about stock.</p>
+      <div class="hero-actions">
+        <a class="btn btn-call" href="tel:+919151248287">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Call 91512 48287
+        </a>
+        <a class="btn btn-sms" href="sms:+919151248287">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Send an SMS
+        </a>
+        <a class="btn btn-ghost" href="#catalog">View medicine list</a>
+      </div>
+      <div class="hero-note">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none"><circle cx="12" cy="12" r="9" stroke="#0E7C6B" stroke-width="2"/><path d="M12 8v4l3 2" stroke="#0E7C6B" stroke-width="2" stroke-linecap="round"/></svg>
+        Use the floating button in the corner to switch between Call and SMS anytime.
+      </div>
+    </div>
+
+    <div class="blister-visual" aria-hidden="true">
+      <div class="strip-label"><span>Today's Strip</span><span>10 x Wellness</span></div>
+      <div class="blister-grid" id="blisterGrid"></div>
+      <div class="foot"><span>Batch: DMS-2026</span><span>Take one call a day</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="trust">
+  <div class="container">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4.5 8-11.5V5l-8-3-8 3v5.5C4 17.5 12 22 12 22z" stroke="currentColor" stroke-width="1.8"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><div class="t">100% Genuine Stock</div><div class="s">Sourced from licensed distributors</div></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 12l2-6h14l2 6M5 12v6h14v-6M9 18v2M15 18v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><div class="t">Fast Home Delivery</div><div class="s">Within the local area</div></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <div><div class="t">Expert Pharmacist</div><div class="s">On-counter guidance</div></div>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8"/></svg>
+      <div><div class="t">Order by Phone</div><div class="s">Call or SMS 91512 48287</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Catalog -->
+<section class="catalog" id="catalog">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow"><span class="dot"></span> Price List</div>
+      <h2>All medicines, at a glance</h2>
+      <p>Search by name or filter by category. Call the store to confirm live stock before you visit.</p>
+    </div>
+
+    <div class="catalog-controls">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="searchInput" type="text" placeholder="Search medicines e.g. Paracetamol, Vitamin C...">
+      </div>
+      <div class="chip-row" id="chipRow"></div>
+    </div>
+
+    <div class="result-count" id="resultCount"></div>
+    <div class="med-grid label-edge" id="medGrid"></div>
+    <div class="no-results" id="noResults" style="display:none;">No medicines match your search. Try a different name, or call us — we may still have it in stock.</div>
+
+    <p class="price-note">Prices are indicative sample prices for this website and may change. Please confirm current price and availability by phone before ordering.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <div class="contact-info">
+        <h2>Reach the counter directly</h2>
+        <p>No app, no waiting — call or text Dheeraj Medical Store and we'll take it from there.</p>
+
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><div class="t">Call or SMS</div><div class="s">+91 91512 48287</div></div>
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4.5 8-11.5V5l-8-3-8 3v5.5C4 17.5 12 22 12 22z" stroke="currentColor" stroke-width="1.8"/></svg>
+          <div><div class="t">Store Hours</div><div class="s">Everyday, 8:00 AM – 10:00 PM</div></div>
+        </div>
+        <div class="contact-detail">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+          <div><div class="t">Address</div><div class="s">Main Market Road, near Bus Stand<br>Gorakhpur, Uttar Pradesh</div></div>
+        </div>
+
+        <div class="contact-cta">
+          <a class="btn btn-call" href="tel:+919151248287"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Call now</a>
+          <a class="btn btn-sms" href="sms:+919151248287"><svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Send SMS</a>
+        </div>
+      </div>
+      <div class="contact-visual">
+        <svg class="big-cross" viewBox="0 0 48 48" fill="none">
+          <rect x="4" y="4" width="40" height="40" rx="12" fill="rgba(255,255,255,0.12)"/>
+          <path d="M24 13v22M13 24h22" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 <strong>DHEERAJ MEDICAL STORE</strong> &middot; +91 91512 48287 &middot; All prices indicative
+</footer>
+
+<!-- Floating Call / SMS toggle -->
+<div class="fab-wrap">
+  <div class="mode-switch" role="group" aria-label="Choose call or SMS mode">
+    <div class="switch-thumb" id="switchThumb"></div>
+    <button type="button" id="modeCallBtn" class="on" aria-pressed="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Call
+    </button>
+    <button type="button" id="modeSmsBtn" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      SMS
+    </button>
+  </div>
+  <button type="button" class="fab" id="fabAction" aria-label="Call Dheeraj Medical Store">
+    <svg viewBox="0 0 24 24" fill="none" id="fabIcon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<script>
+  const STORE_PHONE = "+919151248287";
+
+  // ---------------- Medicine data ----------------
+  const medicines = [
+    { name:"Paracetamol 500mg", pack:"Strip of 10 tablets", category:"Fever & Cold", price:18 },
+    { name:"Ibuprofen 400mg", pack:"Strip of 10 tablets", category:"Pain Relief", price:32 },
+    { name:"Aspirin 75mg", pack:"Strip of 14 tablets", category:"Pain Relief", price:22 },
+    { name:"Diclofenac Gel", pack:"30g tube", category:"Pain Relief", price:95 },
+    { name:"Cetirizine 10mg", pack:"Strip of 10 tablets", category:"Fever & Cold", price:15 },
+    { name:"Cough Syrup (Herbal)", pack:"100ml bottle", category:"Fever & Cold", price:85 },
+    { name:"Levocetirizine 5mg", pack:"Strip of 10 tablets", category:"Fever & Cold", price:28 },
+    { name:"Amoxicillin 500mg", pack:"Strip of 10 capsules", category:"Antibiotics", price:65 },
+    { name:"Azithromycin 500mg", pack:"Strip of 3 tablets", category:"Antibiotics", price:78 },
+    { name:"Metronidazole 400mg", pack:"Strip of 10 tablets", category:"Antibiotics", price:38 },
+    { name:"Vitamin C 500mg", pack:"Bottle of 20 tablets", category:"Vitamins & Supplements", price:110 },
+    { name:"Vitamin D3 60K", pack:"Pack of 4 sachets", category:"Vitamins & Supplements", price:130 },
+    { name:"Multivitamin Capsules", pack:"Strip of 15 capsules", category:"Vitamins & Supplements", price:145 },
+    { name:"Calcium + D3 Tablets", pack:"Strip of 15 tablets", category:"Vitamins & Supplements", price:98 },
+    { name:"ORS Powder", pack:"Box of 5 sachets", category:"Digestive Care", price:45 },
+    { name:"Antacid Tablets", pack:"Strip of 10 tablets", category:"Digestive Care", price:20 },
+    { name:"Domperidone 10mg", pack:"Strip of 10 tablets", category:"Digestive Care", price:34 },
+    { name:"Probiotic Sachets", pack:"Box of 6 sachets", category:"Digestive Care", price:120 },
+    { name:"Antiseptic Liquid", pack:"100ml bottle", category:"First Aid", price:55 },
+    { name:"Cotton Roll", pack:"100g roll", category:"First Aid", price:35 },
+    { name:"Adhesive Bandages", pack:"Box of 20 strips", category:"First Aid", price:40 },
+    { name:"Crepe Bandage", pack:"1 roll, 4 inch", category:"First Aid", price:48 },
+    { name:"Calamine Lotion", pack:"120ml bottle", category:"Skin Care", price:75 },
+    { name:"Antifungal Cream", pack:"20g tube", category:"Skin Care", price:60 },
+    { name:"Sunscreen SPF 50", pack:"50g tube", category:"Skin Care", price:220 },
+    { name:"Moisturising Lotion", pack:"200ml bottle", category:"Skin Care", price:165 },
+    { name:"Glucometer Strips", pack:"Box of 25 strips", category:"Diabetes Care", price:450 },
+    { name:"Metformin 500mg", pack:"Strip of 10 tablets", category:"Diabetes Care", price:26 },
+    { name:"Baby Diaper Rash Cream", pack:"50g tube", category:"Baby Care", price:130 },
+    { name:"Gripe Water", pack:"130ml bottle", category:"Baby Care", price:70 },
+  ];
+
+  const categories = ["All", ...Array.from(new Set(medicines.map(m => m.category)))];
+  let activeCategory = "All";
+  let searchTerm = "";
+
+  // ---------------- Render category chips ----------------
+  const chipRow = document.getElementById("chipRow");
+  categories.forEach(cat => {
+    const chip = document.createElement("button");
+    chip.className = "chip" + (cat === "All" ? " active" : "");
+    chip.textContent = cat;
+    chip.addEventListener("click", () => {
+      activeCategory = cat;
+      document.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+      chip.classList.add("active");
+      renderMedicines();
+    });
+    chipRow.appendChild(chip);
+  });
+
+  // ---------------- Render medicine cards ----------------
+  const medGrid = document.getElementById("medGrid");
+  const resultCount = document.getElementById("resultCount");
+  const noResults = document.getElementById("noResults");
+
+  function callIconSvg(){
+    return '<svg viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  }
+
+  function renderMedicines(){
+    const filtered = medicines.filter(m => {
+      const matchesCategory = activeCategory === "All" || m.category === activeCategory;
+      const matchesSearch = m.name.toLowerCase().includes(searchTerm.toLowerCase());
+      return matchesCategory && matchesSearch;
+    });
+
+    medGrid.innerHTML = "";
+    resultCount.textContent = filtered.length + " medicine" + (filtered.length === 1 ? "" : "s") + " found";
+
+    if (filtered.length === 0){
+      noResults.style.display = "block";
+      return;
+    }
+    noResults.style.display = "none";
+
+    filtered.forEach(m => {
+      const card = document.createElement("div");
+      card.className = "med-card";
+      card.innerHTML = `
+        <div class="top-row">
+          <span class="cat-tag">${m.category}</span>
+          <span class="stock-dot"><span class="d"></span>In Stock</span>
+        </div>
+        <h3>${m.name}</h3>
+        <div class="pack">${m.pack}</div>
+        <div class="price-row">
+          <div class="price mono">&#8377;${m.price} <small>/ pack</small></div>
+          <a class="order-btn" href="tel:${STORE_PHONE}">${callIconSvg()} Order</a>
+        </div>
+      `;
+      medGrid.appendChild(card);
+    });
+  }
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    searchTerm = e.target.value;
+    renderMedicines();
+  });
+
+  renderMedicines();
+
+  // ---------------- Blister visual pills ----------------
+  const blisterGrid = document.getElementById("blisterGrid");
+  for (let i = 0; i < 10; i++){
+    const pill = document.createElement("div");
+    pill.className = "pill" + (i < 4 ? "" : " active");
+    blisterGrid.appendChild(pill);
+  }
+
+  // ---------------- Call / SMS toggle ----------------
+  const modeCallBtn = document.getElementById("modeCallBtn");
+  const modeSmsBtn = document.getElementById("modeSmsBtn");
+  const switchThumb = document.getElementById("switchThumb");
+  const fabAction = document.getElementById("fabAction");
+  const fabIconWrap = document.getElementById("fabIcon");
+
+  const ICONS = {
+    call: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+    sms: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+
+  let mode = "call";
+
+  function setMode(newMode){
+    mode = newMode;
+    const isCall = mode === "call";
+
+    modeCallBtn.classList.toggle("on", isCall);
+    modeSmsBtn.classList.toggle("on", !isCall);
+    modeCallBtn.setAttribute("aria-pressed", isCall);
+    modeSmsBtn.setAttribute("aria-pressed", !isCall);
+
+    switchThumb.classList.toggle("sms", !isCall);
+    switchThumb.style.background = isCall ? "var(--call)" : "var(--sms)";
+
+    fabAction.classList.toggle("sms", !isCall);
+    fabIconWrap.innerHTML = isCall ? ICONS.call : ICONS.sms;
+    fabAction.setAttribute("aria-label", isCall ? "Call Dheeraj Medical Store" : "Send an SMS to Dheeraj Medical Store");
+  }
+
+  modeCallBtn.addEventListener("click", () => setMode("call"));
+  modeSmsBtn.addEventListener("click", () => setMode("sms"));
+
+  fabAction.addEventListener("click", () => {
+    window.location.href = (mode === "call" ? "tel:" : "sms:") + STORE_PHONE;
+  });
+
+  setMode("call");
+</script>
+</body>
+</html>
